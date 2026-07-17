@@ -1,2 +1,2 @@
 # almuudopulaar67-gif.github.io
-Mon premier blog hébergé sur GitHub
+Bienvenue sur mon tout premier blog ! Je vais partager ici mes passions
